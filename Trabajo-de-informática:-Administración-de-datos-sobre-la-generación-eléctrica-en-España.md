@@ -42,6 +42,8 @@ En la cuarta opción del menú, "Eliminar datos" se podrán restaurar datos elim
 
 ## Funciones implementadas y acerca de los ficheros
 
+Los archivos principales utilizados en este trabajo 
+
 menu.c 
 
 
