@@ -39,4 +39,10 @@ En la cuarta opción del menú, "Eliminar datos" se podrán restaurar datos elim
 ![15](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/fecfc660-1d07-426f-bb3f-ec58b9a0f900)
 ![16](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/b2eef1a6-5561-412b-9d79-851325d6e16b)
 ![17](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/8399f84c-4055-4911-bdd4-336979393c6e)
+
+## Funciones implementadas y acerca de los ficheros
+
+menu.c 
+
+
  
