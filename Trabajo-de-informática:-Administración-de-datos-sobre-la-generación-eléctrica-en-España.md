@@ -29,6 +29,8 @@ La segunda opción del menú, datos actuales, es una función de imprimir tabla 
 En la tercera opción de "Ingresar datos" el programa te pide una fecha con mes y año y te da la opción de editar los datos existentes (en el caso de que ya existan datos para la fecha introducida) o crear nuevos datos (si no hay registro de datos para la fecha introducida). 
 
 ![7](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/8aea5393-8bfc-4ef8-9c66-3ac0eb6b60d7)
+
+En la opción de editar datos existentes, se puede cambiar el valor de estos mediante operaciones como suma, resta o
 ![8](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/265545fa-2f4d-43d9-b56c-c716dde96108)
 ![9](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/a1afe0e4-35ed-4731-95de-393e452c431d)
 ![10](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/05e3fe7a-36bd-471f-a847-37e37b521f59)
@@ -39,12 +41,3 @@ En la cuarta opción del menú, "Eliminar datos" se podrán restaurar datos elim
 ![16](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/b2eef1a6-5561-412b-9d79-851325d6e16b)
 ![17](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/8399f84c-4055-4911-bdd4-336979393c6e)
  
-
-
-![11](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/413cdd06-783f-4a12-9e5a-57a63d30a9fd)
-
-
-
-
-
-
