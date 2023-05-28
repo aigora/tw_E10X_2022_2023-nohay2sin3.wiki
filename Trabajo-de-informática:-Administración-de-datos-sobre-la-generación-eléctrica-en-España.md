@@ -1,5 +1,5 @@
-![NO HAY DOS SIN TRES](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99816807/10f30950-c12a-449d-83c0-275936361505)
- al trabajo 
+
+![NO HAY DOS SIN TRES (1)](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99816807/e7ce3d3b-c698-4e1b-ae47-568605ff4df4)
 
 ## Introducción
 En este trabajo, desarrollaremos un programa escrito en leguaje C basado en los datos recogidos sobre la generación eléctrica en España durante los años 2021/2022. 
