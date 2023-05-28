@@ -42,11 +42,42 @@ En la cuarta opción del menú, "Eliminar datos" se podrán restaurar datos elim
 ![16](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/b2eef1a6-5561-412b-9d79-851325d6e16b)
 ![17](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/8399f84c-4055-4911-bdd4-336979393c6e)
 
+##Utilización del programa
+Para poder ejecutar el programa, primero debes compilarlo. Este programa funciona en Windows. Para ello, necesitarás un compilador. Recomendamos instalar MinGW, que es una instalación ligera del compilador GCC. Si ya tienes un compilador de C instalado, no es necesario instalar nada más.
+
+Sigue estos pasos para instalar MinGW:
+
+1. Visita la página de MinGW en SourceForge y descarga el instalador.
+2. Ejecuta el instalador y sigue las instrucciones hasta llegar a la pantalla de selección de opciones de instalación.
+3. Marca todas las casillas del "Basic Setup" para instalar todos los paquetes relacionados con C/C++. Esto evitará problemas futuros.
+4. Luego, ve a la pestaña de instalación y haz clic en "Aplicar cambios". Ten en cuenta que este proceso puede llevar un tiempo.
+![image](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99816807/68110695-0efb-4782-a50e-f9640567625d)
+
+Una vez que hayas completado la instalación, configura las variables de entorno de la siguiente manera:
+
+1. Busca "variables del entorno" en la barra de búsqueda de Windows y selecciona la opción "Editar las variables del entorno".
+2. En el menú que aparece, debajo de los tres cuadros de texto, encontrarás un botón llamado "Variables de entorno". Haz clic en él para abrir una nueva ventana.
+3. En la nueva ventana, verás dos listas: "Variables del usuario" y "Variables del sistema". Nos interesa la lista "Variables del sistema".
+4. Busca la variable llamada "Path" en la lista y haz clic en "Editar".
+5. En el menú emergente, selecciona la opción para añadir una nueva ruta.
+6. Añade la siguiente dirección a la carpeta "bin" de tu instalación de MinGW: "C:\MinGW\bin".
+![image](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99816807/1e55b11a-4add-4cb0-bc58-82825841d5ae)
+
+Después de hacer estos cambios, haz clic en "Aceptar" para guardar los cambios en las variables de entorno. Para verificar si la instalación fue exitosa, abre una nueva terminal y escribe "gcc --version". Debería mostrarte la información del compilador si todo está configurado correctamente.
+
+También es importante comprobar si reconoce el comando "make". Para hacerlo, escribe "make --version" en la terminal. Si muestra información sobre "make", significa que está listo para ser utilizado. Sin embargo, en algunas instalaciones de MinGW, el programa "make" se llama "mingw32-make". Si ese es el caso, puedes utilizar "mingw32-make" en lugar de "make". Para usar "make" en su lugar, puedes renombrar el archivo "mingw32-make" a "make" dentro de la carpeta "bin" de MinGW.
+
+Una vez que hayas verificado que todo funciona correctamente, puedes compilar y ejecutar el programa. Para compilarlo, utiliza el archivo "makefile". Entra en la carpeta de tu proyecto a través de la terminal y simplemente escribe "make". Esto compilará el programa final. Es normal que el compilador muestre advertencias, pero al final debería compilar sin errores críticos.
+![image](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99816807/a0343e38-a72d-46c2-8f7f-2e0ef5f69dea)
+
+
 ## Funciones implementadas y acerca de los ficheros
 
 Los archivos principales utilizados en este trabajo 
 
 menu.c 
+
+
 
 
  
