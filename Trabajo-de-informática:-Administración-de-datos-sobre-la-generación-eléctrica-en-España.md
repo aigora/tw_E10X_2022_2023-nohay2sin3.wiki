@@ -73,6 +73,9 @@ También es importante comprobar si reconoce el comando "make". Para hacerlo, es
 
 Una vez que hayas verificado que todo funciona correctamente, puedes compilar y ejecutar el programa. Para compilarlo, utiliza el archivo "makefile". Entra en la carpeta de tu proyecto a través de la terminal y simplemente escribe "make". Esto compilará el programa final. Es normal que el compilador muestre advertencias, pero al final debería compilar sin errores críticos.
 
+![image](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99816807/d4cfd0b0-4618-4edc-b007-47768b5b33ab)
+
+
 
 
 ## Funciones implementadas y acerca de los ficheros
