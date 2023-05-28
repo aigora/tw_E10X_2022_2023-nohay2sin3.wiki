@@ -42,7 +42,7 @@ En la cuarta opción del menú, "Eliminar datos" se podrán restaurar datos elim
 ![16](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/b2eef1a6-5561-412b-9d79-851325d6e16b)
 ![17](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99018872/8399f84c-4055-4911-bdd4-336979393c6e)
 
-##Utilización del programa
+## Utilización del programa
 Para poder ejecutar el programa, primero debes compilarlo. Este programa funciona en Windows. Para ello, necesitarás un compilador. Recomendamos instalar MinGW, que es una instalación ligera del compilador GCC. Si ya tienes un compilador de C instalado, no es necesario instalar nada más.
 
 Sigue estos pasos para instalar MinGW:
