@@ -63,7 +63,6 @@ Una vez que hayas completado la instalación, configura las variables de entorno
 5. En el menú emergente, selecciona la opción para añadir una nueva ruta.
 6. Añade la siguiente dirección a la carpeta "bin" de tu instalación de MinGW: "C:\MinGW\bin".
 
-![image](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99816807/1e55b11a-4add-4cb0-bc58-82825841d5ae)
 
 
 Después de hacer estos cambios, haz clic en "Aceptar" para guardar los cambios en las variables de entorno. Para verificar si la instalación fue exitosa, abre una nueva terminal y escribe "gcc --version". Debería mostrarte la información del compilador si todo está configurado correctamente.
