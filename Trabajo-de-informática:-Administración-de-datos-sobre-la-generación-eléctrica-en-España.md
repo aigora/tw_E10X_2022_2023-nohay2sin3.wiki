@@ -51,6 +51,7 @@ Sigue estos pasos para instalar MinGW:
 2. Ejecuta el instalador y sigue las instrucciones hasta llegar a la pantalla de selección de opciones de instalación.
 3. Marca todas las casillas del "Basic Setup" para instalar todos los paquetes relacionados con C/C++. Esto evitará problemas futuros.
 4. Luego, ve a la pestaña de instalación y haz clic en "Aplicar cambios". Ten en cuenta que este proceso puede llevar un tiempo.
+
 ![image](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99816807/68110695-0efb-4782-a50e-f9640567625d)
 
 Una vez que hayas completado la instalación, configura las variables de entorno de la siguiente manera:
@@ -61,13 +62,16 @@ Una vez que hayas completado la instalación, configura las variables de entorno
 4. Busca la variable llamada "Path" en la lista y haz clic en "Editar".
 5. En el menú emergente, selecciona la opción para añadir una nueva ruta.
 6. Añade la siguiente dirección a la carpeta "bin" de tu instalación de MinGW: "C:\MinGW\bin".
+
 ![image](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99816807/1e55b11a-4add-4cb0-bc58-82825841d5ae)
+
 
 Después de hacer estos cambios, haz clic en "Aceptar" para guardar los cambios en las variables de entorno. Para verificar si la instalación fue exitosa, abre una nueva terminal y escribe "gcc --version". Debería mostrarte la información del compilador si todo está configurado correctamente.
 
 También es importante comprobar si reconoce el comando "make". Para hacerlo, escribe "make --version" en la terminal. Si muestra información sobre "make", significa que está listo para ser utilizado. Sin embargo, en algunas instalaciones de MinGW, el programa "make" se llama "mingw32-make". Si ese es el caso, puedes utilizar "mingw32-make" en lugar de "make". Para usar "make" en su lugar, puedes renombrar el archivo "mingw32-make" a "make" dentro de la carpeta "bin" de MinGW.
 
 Una vez que hayas verificado que todo funciona correctamente, puedes compilar y ejecutar el programa. Para compilarlo, utiliza el archivo "makefile". Entra en la carpeta de tu proyecto a través de la terminal y simplemente escribe "make". Esto compilará el programa final. Es normal que el compilador muestre advertencias, pero al final debería compilar sin errores críticos.
+
 ![image](https://github.com/aigora/tw_E10X_2022_2023-nohay2sin3/assets/99816807/a0343e38-a72d-46c2-8f7f-2e0ef5f69dea)
 
 
