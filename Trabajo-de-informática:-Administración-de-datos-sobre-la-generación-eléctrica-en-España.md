@@ -79,6 +79,107 @@ Una vez que hayas verificado que todo funciona correctamente, puedes compilar y 
 
 
 ## Funciones implementadas y acerca de los ficheros
+Para mantener un orden dentro del programa,hemos creado diferentes archivos de códigos con nombres que describen su función dentro del programa, en total se han usado 4 archivos, cada uno con su librería correspondiente.
+
+Los archivos principales utilizados en este trabajo son: “main.c”, “estadistica.c”, “leerFichero.c” y “menu.c”.
+
+“menu.c”, lo utilizaremos para almacenar pantallas que se usan como menús.
+La libreria  “leerFichero.c”, se utiliza para todo lo que sea sacar, introducir, editar o eliminar datos de los distintos ficheros usados. 
+La librería “estadistica.c” es la encargada de hacer los distintos cálculos estadísticos y meterlos en sus correspondientes ficheros. 
+Por último, está “main.c”, el cual contiene el código principal del programa y junta todas las funciones de las librerías mencionadas anteriormente.
+
+Ahora se va a describir y mencionar lo que contiene leerFichero.h y estadistica.h, puesto que menu.h solo contiene varios “printf()” con lo que se muestre en pantalla: 
+
+*leerFichero.h:
+
+-Estructuras para lectura del fichero de energías:
+typedef struct {
+     int month;
+     int year;
+} fechas;
+·Esta estructura se encarga de almacenar años y meses en un mismo tipo de dato “fecha”.
+*********************************************************************************************************
+typedef struct {
+     char nombre_fuente[50];	
+     double valor_mes[12];
+     int eliminado[12];
+     int calculable[12];
+} energia;
+
+·En esta estructura se guardan los distintos datos de las fuentes, cabe destacar que tanto “eliminado” como “calculable” son vectores que marcan distintos datos provisionalmente hasta guardar cambios, si “eliminado” tiene valor de 1 para el mes correspondiente, este se eliminará al guardar cambios al salir del programa, de lo contrario tendrá valor de 0 (por defecto), lo mismo ocurre con “calculable”, si tiene un valor de 1 se usará para hacer cálculos estadísticos, en caso contrario tendrá un valor 0 y no se usará.
+*********************************************************************************************************
+typedef struct {
+     fecha date[12];
+     energia data[18];
+} datos;
+
+·Un vector de esta estructura se encarga de almacenar los datos de todas las fuentes, de esta forma, la primera posición del vector se corresponde al año, la siguiente sería del tipo de fuente, y por último el mes (en caso de no querer el nombre de la fuente).
+*********************************************************************************************************
+-Estructuras para lectura de los ficheros de cálculos:
+typedef struct {
+     char dato_calculo[18][100];
+     char nombre_calculo[50];
+} tipo_calculo;
+
+·Estructura que se encarga de almacenar todo lo referido a un fichero de un solo cálculo.
+*********************************************************************************************************
+typedef struct {
+     tipo_calculo dato[8];
+} resultado;
+
+·Estructura que se encarga de almacenar todo lo referido a todos los ficheros de cálculos usando la estructura anterior.
+*********************************************************************************************************
+-Funciones:
+
+void numeroColumnas(char filas[ ], int *numDatos);
+·Función que cuenta el número de datos que hay en el fichero de energías.
+*********************************************************************************************************
+void compilarFechas(char filas[ ], datos memoria[ ]);
+·Función que lee la fila de fechas del fichero y las almacena en un vector de estructura “datos”.
+*********************************************************************************************************
+void numeroYears(datos GWh[ ], int *numYear);
+·Función que cuenta los años viendo si hay años distintos de 0.
+*********************************************************************************************************
+void leerTitulo(char fila[ ], datos memoria[ ], int numYear, int numFuente);
+·Función que asigna el nombre de cada fuente a una posición de año y fuente dadas.
+*********************************************************************************************************
+void compilarDatos(char fila[ ], datos memoria[ ], int numYear, int numFuentes, int meses[ ]);
+·Función que lee los datos del fichero y los almacena en la estructura de datos teniendo en cuenta la fuente, año y mes al que pertenecen.
+*********************************************************************************************************
+void Imprimir_tabla(datos GWh[ ], int numYear, int num_mes_por_year[ ]);
+·Función que imprime en pantalla los datos de las fuentes junto a sus fechas, hay dos formas de verlos, con un buscador avanzado o mediante tablas que te enseñan año por año.
+*********************************************************************************************************
+void hacer_copia_seguridad(char filas[ ][10000], int numYear, int num_mes_por_year[ ], datos GWh[ ]);
+·Función que se encarga de crear una copia de seguridad del fichero antes de poder ser editado, se hace para tener una copia en caso de no querer guardar los cambios.
+*********************************************************************************************************
+void guardar_datos(char filas[ ][10000], int numYear, int num_mes_por_year[ ], datos GWh[ ]);
+·Función que guarda los cambios realizados con el programa, alterando el fichero original, luego se preguntará si se quiere quedarse con la versión alterada o con la copia de seguridad.
+*********************************************************************************************************
+void escoger_fichero_salida(char filas[ ][10000], int numYear, int num_mes_por_year[ ], datos GWh[ ]);
+·Función que te pregunta si quieres guardar cambios creados en el fichero mediante el programa de forma definitiva, en caso de no querer hacerlo se guardará el fichero creado mediante “hacer_copia_seguridad”.
+*********************************************************************************************************
+void eliminar_dato(datos GWh [ ], int numYear, int num_mes_por_year[ ]);
+·Función que se encarga de eliminar o restaurar datos de forma provisional en el programa, esto solo se hará permanente en caso de guardar cambios al salir del programa.
+*********************************************************************************************************
+void ingresar_editar_dato(datos GWh [ ], int numYear, int num_mes_por_year[ ]);
+·Función que se encarga de editar datos existentes mediante la comprobación si la fecha existe, en caso de que no exista creará un año entero nuevo, y te pedirá que des valores a la fecha que le hayas dado, el resto de meses tendrán asignados valores de 0 en “calculable” para no tenerlos en cuenta para los cálculos hasta ser editados de nuevo.
+
+Cabe decir que en el uso de esta función se confía en el usuario de introducir fechas con sentido, de lo contrario el programa puede dejar de funcionar.
+*********************************************************************************************************
+
+*estadistica.h:
+
+-Funciones:
+
+void calculos(int year, datos GWh[ ], int numYear);
+·Función que se encarga de hacer los cálculos estadísticos (y ordenar de mayor a menor datos en caso de ser necesario), y almacenarlos en 8 ficheros distintos, cada uno de ellos para un solo cálculo concreto.
+*********************************************************************************************************
+void compilar_resultados(int numYear, resultado estadistica[ ]);
+·Función que se encarga de leer los 8 ficheros distintos y meterlos en la estructura “resultado”, para poder mostrarlos en pantalla.
+*********************************************************************************************************
+void imprimir_resultados(int numYear, resultado estadistica[ ]);
+·Función que se encarga de mostrar en pantalla lo almacenado dentro de la estructura “resultado”.
+*********************************************************************************************************
 
 
 
