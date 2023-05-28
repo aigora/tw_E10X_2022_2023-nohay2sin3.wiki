@@ -80,9 +80,7 @@ Una vez que hayas verificado que todo funciona correctamente, puedes compilar y 
 
 ## Funciones implementadas y acerca de los ficheros
 
-Los archivos principales utilizados en este trabajo 
 
-menu.c 
 
 
 
